@@ -375,3 +375,6 @@ footer img{width:175px}
 .team-card .audit-row{animation:rowIn .4s both}
 .team-card .audit-row:nth-child(2){animation-delay:.12s}.team-card .audit-row:nth-child(3){animation-delay:.24s}.team-card .audit-row:nth-child(4){animation-delay:.36s}.team-card .audit-row:nth-child(5){animation-delay:.48s}
 @media (prefers-reduced-motion:reduce){.team-card .audit-row{animation:none}}
+/* Шесть пунктов меню: на средних ширинах не переносим и уплотняем */
+.bar>nav a{white-space:nowrap}
+@media(max-width:1100px) and (min-width:961px){.bar>nav{gap:16px;font-size:14px}.bar .btn{padding:0 14px}}
